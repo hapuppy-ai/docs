@@ -33,7 +33,10 @@ Page paths in `docs.json` are written without the `.mdx` extension and without a
 
 Two groups of pages are intentionally not listed in `docs.json` but the source files are preserved so they can be re-enabled later:
 
-- `api-reference/videos/*.mdx` — Video endpoints (Create / List / Get / Download / Delete). The product does not yet ship a video API.
+- Image and video generation pages (`api-reference/images/*`, `api-reference/videos/*`, EN + ZH) were **deleted** on 2026-12-14, not just hidden:
+  Hapuppy does not offer image/video generation, and hidden Mintlify pages are still publicly served. Creem (payment processor) treats any
+  image/video generation surface as requiring its Moderation API + Customer Credits. Old URLs redirect to the chat page (see `redirects` in docs.json).
+  Do not re-add image/video models or endpoints to the docs without that integration in place. The files are in git history.
 - `guides/errors.mdx` — the error-handling guide. References to it from other pages were also removed.
 - `guides/claude-apply.mdx` and `zh/guides/claude-apply.mdx` — the retired Claude application flow. Claude no longer needs an application and there is no role-play (RP) restriction; links to these pages were removed.
 

@@ -66,13 +66,6 @@
                 ]
               },
               {
-                "group": "Images",
-                "pages": [
-                  "api-reference/images/generations",
-                  "api-reference/images/edits"
-                ]
-              },
-              {
                 "group": "Audio",
                 "pages": [
                   "api-reference/audio/speech",
@@ -148,13 +141,6 @@
                 ]
               },
               {
-                "group": "图像",
-                "pages": [
-                  "zh/api-reference/images/generations",
-                  "zh/api-reference/images/edits"
-                ]
-              },
-              {
                 "group": "音频",
                 "pages": [
                   "zh/api-reference/audio/speech",
@@ -211,5 +197,19 @@
     "socials": {
       "discord": "https://discord.gg/YWayJmZKCu"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/api-reference/images/:slug*",
+      "destination": "/api-reference/chat/completions"
+    },
+    {
+      "source": "/zh/api-reference/images/:slug*",
+      "destination": "/zh/api-reference/chat/completions"
+    },
+    {
+      "source": "/api-reference/videos/:slug*",
+      "destination": "/api-reference/chat/completions"
+    }
+  ]
 }
